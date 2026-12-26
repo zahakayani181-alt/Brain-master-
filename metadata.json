@@ -1,0 +1,6 @@
+{
+  "name": "Brain Master – Tricky Puzzle Challenge",
+  "description": "A colorful 2D/3D hybrid mobile brain puzzle game featuring 100 unique tricky levels across 10 puzzle types, daily challenges, unlockable themes, hints, and rewards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
